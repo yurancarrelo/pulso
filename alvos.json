@@ -1,0 +1,6 @@
+[
+  {"nome": "GitHub", "host": "github.com", "porta": 443},
+  {"nome": "Universidade de Aveiro", "host": "www.ua.pt", "porta": 443},
+  {"nome": "Wikipédia", "host": "pt.wikipedia.org", "porta": 443},
+  {"nome": "Cloudflare", "host": "www.cloudflare.com", "porta": 443}
+]
